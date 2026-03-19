@@ -18,7 +18,7 @@ const Header = () => {
                   </li>
                   <li>
                     <FaEnvelope style={{ fontSize: '14px', color: '#f8ca38', marginRight: '10px' }} />
-                    <p className="p3">ragav9760@gmail.com</p>
+                    <p className="p3">dharani9760@gmail.com</p>
                   </li>
                   <li>
                     <FaPhoneSquareAlt style={{ fontSize: '14px', color: '#f8ca38', marginRight: '10px' }} />

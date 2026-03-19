@@ -44,7 +44,7 @@ function Footer(){
                             <p className='footerp5 p6'>+91 6380962804</p>
                             </li>
                             <li className='footerp4'><FaEnvelope style={{color:'#f8ca38',fontSize:'18px',marginRight:'10px'}} />Email
-                            <p className='footerp5 p6'>ragav9760@gmail.com</p>
+                            <p className='footerp5 p6'>dharani9760@gmail.com</p>
                             </li>
                             <li className='footerp4'><FaMapMarker style={{color:'#f8ca38',fontSize:'18px',marginRight:'10px'}}/>Address
                             <p className='footerp5'>66 road, gp street, cbe
